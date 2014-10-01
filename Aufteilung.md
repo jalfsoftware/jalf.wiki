@@ -1,0 +1,44 @@
+Flaiker - **Map- und Spielerlogik**:
+- Variables Laden von Leveln + Levelauswahlscreen
+- Logik für UI-Elemente
+  - Spielzeit
+  - Leben
+  - Lebenspunkte
+- Beziehung zwischen Maptiles und Spielphysik
+  - Eis verlangsamt Beschleunigung des Spielers
+  - Leitern ermöglichen Klettern
+
+***
+
+haenschenklein - **UI-Gestaltung und Grafikdesign**
+- Ingame-UI
+- Menü-UI
+- Assets(+Animationen) für:
+  - Spieler
+  - Gegner
+  - Maptilesets
+  - Items
+  - Fähigkeiten
+
+***
+
+Aloewen - **Gegner und KI**
+- Gegner
+- Bewegung der Gegner und Nutzen von Fähigkeiten durch KI
+  - Bei Wand -> Richtung wechseln
+- Interaktion zwischen Gegner und Spieler
+  - Schaden bei Zusammenstoß
+
+***
+
+oOAbaddonOo **Fähigkeiten und Items**
+- Fähigkeiten für Spieler und Gegner
+  - Feuerball
+  - Unverwundbarkeit
+  - Geschwindigkeitserhöhung
+  - Sprunghöhe / Doppelsprung
+- Fähigkeiten werden durch das Aufheben von Items freigeschaltet
+- Items ohne Fähigkeiten
+  - Leben++
+  - HP++
+  - ...
