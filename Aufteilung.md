@@ -1,8 +1,20 @@
+Basisimplementierung (Branch: base):
+- ~~Screens~~
+  - ~~MenuScreen~~
+  - ~~OptionsScreen~~
+  - ~~GameScreen~~
+- ~~Eine Map~~
+- ~~Abbilden der Map im Spiel~~
+- ~~Spieler + Bewegung des Spielers~~
+
+***
+
 Flaiker - **Map- und Spielerlogik**:
-- Variables Laden von Leveln + Levelauswahlscreen
+- ~~Kollisionsabfrage~~
+- ~~Variables Laden von Leveln + Levelauswahlscreen~~
 - Logik für UI-Elemente
-  - Spielzeit
-  - Leben
+  - ~~Spielzeit~~
+  - ~~Leben~~
   - Lebenspunkte
 - Beziehung zwischen Maptiles und Spielphysik
   - Eis verlangsamt Beschleunigung des Spielers
@@ -31,7 +43,7 @@ Aloewen - **Gegner und KI**
 
 ***
 
-oOAbaddonOo **Fähigkeiten und Items**
+oOAbaddonOo - **Fähigkeiten und Items**
 - Fähigkeiten für Spieler und Gegner
   - Feuerball
   - Unverwundbarkeit
