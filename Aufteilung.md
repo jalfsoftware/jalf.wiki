@@ -59,12 +59,13 @@ Aloewen - **Gegner und KI**
 
 oOAbaddonOo - **Fähigkeiten und Items**
 - Fähigkeiten für Spieler und Gegner
-  - Feuerball
+  - ~~Feuerball~~
+    - Poolable
   - Unverwundbarkeit
-  - Geschwindigkeitserhöhung
-  - Sprunghöhe / Doppelsprung
-- Fähigkeiten werden durch das Aufheben von Items freigeschaltet
-- Items ohne Fähigkeiten
-  - Leben++
-  - HP++
-  - ...
+  - ~~Geschwindigkeitserhöhung~~
+  - ~~Sprunghöhe / Doppelsprung~~
+- ~~Fähigkeiten werden durch das Aufheben von Items freigeschaltet~~
+- ~~Items ohne Fähigkeiten~~
+  - ~~Leben++~~
+  - ~~HP++~~
+- Itemtiles zu Objekten
