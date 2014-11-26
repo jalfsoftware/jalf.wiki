@@ -1,3 +1,4 @@
+[IntelliJ Auto-Formatter-Profil](http://dl.jalfsoftware.com/flcodestyle.xml)
 # Einrückung
 4 Leerzeichen als ein Tab
 
@@ -9,5 +10,3 @@ Nicht verpflichtend
 
 # Zeilenbreite
 Max: 140 Zeichen
-
-[IntelliJ Auto-Formatter-Profil](http://dl.jalfsoftware.com/flcodestyle.xml)
