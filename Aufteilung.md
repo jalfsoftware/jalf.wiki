@@ -49,9 +49,9 @@ haenschenklein - **UI-Gestaltung und Grafikdesign**
 ***
 
 Aloewen - **Gegner und KI**
-- Gegner
-- Bewegung der Gegner und Nutzen von Fähigkeiten durch KI
-  - Bei Wand -> Richtung wechseln
+- ~~Gegner~~
+- ~~Bewegung der Gegner~~ und Nutzen von Fähigkeiten durch KI
+  - ~~Bei Wand -> Richtung wechseln~~
 - Interaktion zwischen Gegner und Spieler
   - Schaden bei Zusammenstoß
 
