@@ -5,6 +5,6 @@
     * Code Style
       * [[Namenskonventionen]]
       * [[Code-Formatierung]]
-    * [[Workflow / Versionskontrolle]]
+    * [[Workflow + VCS]]
   * Projektdokumentation
     * [[Verwendete externe Bibliotheken]]
