@@ -1,5 +1,5 @@
 [IntelliJ Auto-Formatter-Profil](http://dl.jalfsoftware.com/flcodestyle.xml)
-### Einrückung
+### Einrückung / Whitespace
 4 Leerzeichen als ein Tab
 
 ### Java-Doc
