@@ -1,4 +1,4 @@
-Orientierung an offiziellen [Oracle Code Naming Conventions](http://www.oracle.com/technetwork/java/codeconventions-135099.html).
+Orientierung an offiziellen [Oracle Code Naming Conventions](http://www.oracle.com/technetwork/java/codeconventions-135099.html) + [Code Conventions for Java](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html).
 
 Typ | Namensgebung
 --- | ---
