@@ -6,6 +6,7 @@
       * [[Namenskonventionen]]
       * [[Code-Formatierung]]
     * [[Workflow + VCS]]
+    * [[IDE Einrichtung]]
   * Projektdokumentation
     * [[Verwendete externe Bibliotheken]]
     * [[Verzeichnisstruktur]]
