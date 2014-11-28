@@ -8,3 +8,4 @@
     * [[Workflow + VCS]]
   * Projektdokumentation
     * [[Verwendete externe Bibliotheken]]
+    * [[Verzeichnisstruktur]]
