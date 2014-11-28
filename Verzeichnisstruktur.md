@@ -19,14 +19,14 @@ settings.gradle |
   - __konzepte__ Designkonzepte, nicht im Spiel eingebunden
   - __skin__  Schriftarten, Bilder, Definitionen für den von Scene2d.UI verwendeten Skin zur Darstellung des GUI
 - __src/com/jalfsoftware/jalf__
-  - __entities__
-  - __helper__
-  - __screens__
-  - __services__
-  - _Jalf.java_
-- _build.gradle_
+  - __entities__ Paket enthält Spieler- und Gegnerklassen
+  - __helper__ Paket für sonst nicht weiter kategorisierbare Klassen (z. B. Map-Halterklasse)
+  - __screens__ Screens
+  - __services__ Paket für Services wie Benutzereinstellungen, Sound- und Spielfortschrittmanager
+  - _Jalf.java_ Klasse für Spielinstanz / Gamestatemanager
+- _build.gradle_ Gradle-Konfiguration für Core-Modul-Abhängigkeiten
 
 ### desktop ###
 - __src/com/jalfsoftware/desktop__
  - _DesktopLauncher.java_ Enthält main-Methode und ist der Einstieg in das Programm für Ausführung auf dem Desktop
-- _build.gradle_
+- _build.gradle_ Gradle-Konfiguration für Desktop-Modul-Abhängigkeiten
