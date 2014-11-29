@@ -19,7 +19,7 @@ Flaiker - **Map- und Spielerlogik**:
 - ~~Beziehung zwischen Maptiles und Spielphysik~~
   - ~~Eis verlangsamt Beschleunigung des Spielers~~
   - ~~Leitern ermöglichen Klettern~~
-- Debugkonsole
+- ~~Debugkonsole~~
 
 ***
 
