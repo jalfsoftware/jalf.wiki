@@ -10,3 +10,4 @@
   * Projektdokumentation
     * [[Verwendete externe Bibliotheken]]
     * [[Verzeichnisstruktur]]
+    * [[Debugkonsole Kommandos]]
