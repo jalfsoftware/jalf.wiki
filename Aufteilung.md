@@ -37,17 +37,17 @@ haenschenklein - **UI-Gestaltung und Grafikdesign**
 - Assets(+Animationen) für:
   - Spieler
     - Der JALF
-  - Gegner
-  - Maptilesets
-    - Eis
-    - Schlamm
-    - Gras
-    - Spikes/Lava/Feuer
-    - Wasser
-  - Items
-    - Münzen
-    - Fähigkeiten Items
-  - Fähigkeiten
+  - ~~Gegner~~
+  - ~~Maptilesets~~
+    - ~~Eis~~
+    - ~~Schlamm~~
+    - ~~Gras~~
+    - ~~Spikes/Lava/Feuer~~
+    - ~~Wasser~~
+  - ~~Items~~
+    - ~~Münzen~~
+    - ~~Fähigkeiten Items~~
+  - ~~Fähigkeiten~~
 
 ***
 
