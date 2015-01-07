@@ -27,23 +27,20 @@ Flaiker - **Map- und Spielerlogik**:
 
 haenschenklein - **UI-Gestaltung und Grafikdesign**
 - Ingame-UI
-  - Parameter
+  - ~~Parameter~~
     - ~~Zeit~~
     - ~~Leben~~
-    - aktuelle Ability-
-    - Score (Was zählen wir?)
+    - aktuelle Ability
 - Menü-UI
-    - Game-Over-Screen
+    - ~~Game-Over-Screen~~
 - Assets(+Animationen) für:
-  - Spieler
-    - Der JALF
+  - ~~Spieler~~
+    - ~~Der JALF~~
   - ~~Gegner~~
   - ~~Maptilesets~~
     - ~~Eis~~
     - ~~Schlamm~~
     - ~~Gras~~
-    - ~~Spikes/Lava/Feuer~~
-    - ~~Wasser~~
   - ~~Items~~
     - ~~Münzen~~
     - ~~Fähigkeiten Items~~
