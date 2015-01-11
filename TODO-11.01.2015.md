@@ -1,5 +1,5 @@
 TODO 11.01.2015:
-- Repository reparieren
+- ~~Repository reparieren~~
 - Präsentationsmap erstellen, neuen Release packen (v1.0)
 - Doku
 	- Statisitiken generieren + Commitlog
