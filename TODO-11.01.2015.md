@@ -1,0 +1,24 @@
+TODO 11.01.2015:
+- Repository reparieren
+- Präsentationsmap erstellen, neuen Release packen (v1.0)
+- Doku
+	- Statisitiken generieren + Commitlog
+	- Quellcode extrahieren formatiert
+	- Klassendiagramme etc.
+	- Klassenbeschreibung
+	- Pflichtenheft abarbeiten
+	- Quellen für externe Bibliotheken (+ Links zu Wikis)
+- Präsentation
+	- Umgebung beschreiben
+		- Java 8, Linux Mac Windows
+		- Maus, Tastatur
+	- Vorstellung, Spielanleitung (anhand Präsentationsmap)
+	- Jeder beschreibt seinen Aufgabenbereich (kurz)
+		- Probleme, was wurde nicht umgesetzt und warum
+		- Was ist noch dazu gekommen und warum
+	- Tests
+		- aus den Fingern saugen
+	- Arbeitsaufwand
+	- Wartung (...)
+	- Ausblick
+		- Was kann "das nächste Entwicklerteam" ergänzen, wo ansetzen
